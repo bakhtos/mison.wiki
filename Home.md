@@ -11,7 +11,10 @@ These steps can also be combined in a single CLI command (see [[End-to-end proce
 
 ## Available backends
 
-Currently, the supported backends are: PyDriller, GitHub API.
+Currently, the supported backends are: 
+- PyDriller
+- GitHub API
+
 Feel free to submit a pull request adding a new backend to the tool, see Contributing guidelines.
 
 ## File to microservice mapping
