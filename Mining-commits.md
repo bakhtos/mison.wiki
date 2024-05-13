@@ -3,6 +3,10 @@
 In this wiki we describe how to use command-line options to mine commits of a git repository with MiSON.
 Functions of MiSON can also be imported into a script, in which case consult their respective docstrings.
 
+The results will be a `csv` file with a row for each modified file in each commit. The fields that are saved are `commit_hash`, `author_name`, `author_email`, `committer_name`, `committer_email`, `commit_date`, `additions`, `deletions`, and `filename`.
+
+Additionally, it is possible to map modified files to the corresponding microservice by providing a custom mapping function. Then the saved table will also contain the field `microservice.`
+
 ## Common arguments
 
 The main command for mining commits with MiSON is `mison commit`.
@@ -13,11 +17,12 @@ At least the fool options are mandatory for all cases:
 
 - `--repo` Path to the repository. Depending on the backend used can be a local path or a URL
 - `--backend` Which backend to use, current options are `github` and `pydriller`
-- `--commit_table` Output path to save the `csv` table of all mined commits and their file modifications
+- `--commit_table` Output path to save the `csv` table of all mined commits and their file modifications. Can be `default`, in which case the format is `mison_BACKEND_commit_table_TIMESTAMP.csv`
 
 ### Optional arguments
 
 These arguments can be provided in case mapping from the modified file name to the corresponding microservice is necessary.
+
 - `--import_mapping_file` The name of the file from which a user-defined function of signature `str -> str` is imported. Can be a `*.py` file, in which case the default expected function name is `microservice_mapping` (can be modified with `--import_mapping_func`, see below). Another option is to provide the name of a module defined in `mison.mappings`, for example `mison.mappings.trainticket` (feel free to submit a pull request adding mappings for common benchmarks!)
 - `--import_mapping_func` The name of the function to import from a specified custom file
 
