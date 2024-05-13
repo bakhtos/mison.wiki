@@ -5,7 +5,7 @@ Functions of MiSON can also be imported into a script, in which case consult the
 
 The results will be a `csv` file with a row for each modified file in each commit. The fields that are saved are `commit_hash`, `author_name`, `author_email`, `committer_name`, `committer_email`, `commit_date`, `additions`, `deletions`, and `filename`.
 
-Additionally, it is possible to map modified files to the corresponding microservice by providing a custom mapping function. Then the saved table will also contain the field `microservice.`
+Additionally, it is possible to map modified files to the corresponding microservice by providing a custom mapping function. Then the saved table will also contain the field `microservice`.
 
 ## Common arguments
 
