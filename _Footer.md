@@ -1,0 +1,1 @@
+Original paper: [Bakhtin, Alexander, Xiaozhou Li, and Davide Taibi. "Temporal community detection in developer collaboration networks of microservice projects." In European Conference on Software Architecture, pp. 174-182. Cham: Springer Nature Switzerland, 2024.](https://doi.org/10.1007/978-3-031-70797-1_11)
